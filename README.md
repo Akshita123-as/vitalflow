@@ -61,6 +61,9 @@ Future Improvements
 * Cloud monitoring
 * Analytics dashboard
 
+Screenshot:
+show how the website looks like: https://github.com/Akshita123-as/vitalflow/blob/main/Screenshot%20(19).png
+
 👨‍💻 Developed By
 
 Akshita Amara
